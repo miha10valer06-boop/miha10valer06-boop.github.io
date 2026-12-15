@@ -89,3 +89,11 @@ header nav{font-size:13px;gap:10px}
 .library .pick img{max-height:300px;background:white}
 .library .pick .fine{margin-bottom:20px}
 @media(max-width:700px){.library .more-info,.library .cf-product{display:block}.more-info aside{margin-top:24px}.library .pick{padding:18px}.cf-product .specs{font-size:14px}}
+.topic-copy{max-width:740px;font:19px/1.7 Georgia,serif;overflow-wrap:anywhere}
+.library .topic-copy h2{margin:36px 0 12px;font-size:clamp(25px,3vw,33px);text-wrap:balance}
+.library .topic-copy p{margin:0 0 18px}
+.library .topic-copy+.grid:has(>.card:only-child){display:block;max-width:740px}
+.library .topic-copy+.grid>.card:only-child{display:grid;grid-template-columns:34% 1fr;column-gap:24px;padding:18px;background:#e6eee6;border-radius:16px;align-items:end}
+.library .topic-copy+.grid>.card:only-child .cover{grid-row:1/3;margin:0}
+.library .topic-copy+.grid>.card:only-child h3{align-self:start;font-size:clamp(16px,2.1vw,22px);display:block}
+@media(max-width:600px){.topic-copy{font-size:18px}.library .topic-copy+.grid>.card:only-child{display:block}}
