@@ -69,3 +69,23 @@ header nav{margin:0;gap:16px}
 .library .intro{font-size:19px}
 header nav{font-size:13px;gap:10px}
 }
+.library .cf-product{gap:clamp(24px,5vw,70px);grid-template-columns:1.04fr 1fr}
+.cf-product .gallery{min-width:0}
+.cf-product .hero{background:white;border:1px solid #dfe4dc}
+.cf-product .hero img{height:clamp(300px,38vw,530px);object-fit:contain}
+.cf-product .enlarge{display:block;font-size:13px;text-align:center;margin:10px auto;color:#526962}
+.library .cf-product h1{margin:12px 0 16px}
+.creator{margin:0 0 8px}
+.rating{color:#7d5126;font-size:15px}
+.cf-product .specs{font-size:15px;margin-top:12px}
+.cf-product .button{display:block;text-align:center;padding:15px}
+.library .more-info{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:6%;margin:36px 0}
+.more-info section{margin:0}
+.more-info p{font:18px/1.65 Georgia;margin:9px 0}
+.more-info aside{align-self:start;padding:25px;border-radius:16px;background:#e6eee6}
+.more-info aside a{display:block;font:23px/1.25 Georgia;margin-top:16px}
+.library .pick{background:#edf1e9;border-radius:18px;padding:26px;margin:12px 0;border:none;align-items:center}
+.library .pick figure{position:static}
+.library .pick img{max-height:300px;background:white}
+.library .pick .fine{margin-bottom:20px}
+@media(max-width:700px){.library .more-info,.library .cf-product{display:block}.more-info aside{margin-top:24px}.library .pick{padding:18px}.cf-product .specs{font-size:14px}}
